@@ -1,5 +1,3 @@
-//C aula6 exemplo2
-
 //crescente 
 
 
